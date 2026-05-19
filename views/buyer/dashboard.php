@@ -8,7 +8,7 @@ if (!isset($_SESSION["user_id"])) {
 }
 
 ?>
-
+//link
 <link rel="stylesheet" href="../../assets/style.css">
 
 <h2>Buyer Dashboard</h2>
